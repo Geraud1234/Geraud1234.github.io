@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geraud Houngbo — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">GH</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-label fade-up delay-1">Marketing &amp; Leadership</div>
+      <h1 class="hero-name fade-up delay-2">
+        Geraud<br /><em>Houngbo</em>
+      </h1>
+      <p class="hero-tagline fade-up delay-3">
+        Marketing student, coach, and communicator — driven by<br />strategy, people, and purpose.
+      </p>
+      <div class="hero-cta fade-up delay-4">
+        <a href="#about" class="btn btn-primary">Discover More</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-deco">
+      <div class="deco-circle"></div>
+      <div class="deco-line"></div>
+    </div>
+    <div class="hero-scroll-hint fade-up delay-5">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-left">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">A Leader On &amp;<br/>Off the Field</h2>
+        <div class="about-accent-bar"></div>
+      </div>
+      <div class="about-right">
+        <p class="about-text">
+          I'm Geraud — a marketing student at Rutgers University Newark with a background that spans healthcare support, athletics coaching, and multilingual communication. I graduated from The British School of Lomé and bring an international perspective to everything I do.
+        </p>
+        <p class="about-text">
+          Whether I'm on the sideline motivating players or supporting a pharmacy team, I lead with empathy, strategy, and energy. I'm fluent in English and French, conversational in Spanish, and always eager to grow.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Languages Fluent</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Years Coaching</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">BA</span>
+            <span class="stat-label">Marketing @ Rutgers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">Work Experience</div>
+      <h2 class="section-title">Where I've Made<br/> an Impact</h2>
+      <div class="exp-grid">
+
+        <div class="exp-card" data-index="01">
+          <div class="exp-card-top">
+            <div class="exp-icon">🏃</div>
+            <span class="exp-date">Sep 2024 – Mar 2025</span>
+          </div>
+          <h3 class="exp-role">Student Assistant Coach</h3>
+          <p class="exp-company">The British School of Lomé</p>
+          <ul class="exp-details">
+            <li>Developed practice plans and strategies for team improvement</li>
+            <li>Supported head coach during game preparations and team meetings</li>
+            <li>Organized equipment and ensured readiness for practice and games</li>
+            <li>Communicated with players to foster teamwork and positive relationships</li>
+            <li>Motivated players to enhance attendance and participation</li>
+            <li>Conducted sessions and instructed players on technique and strategy</li>
+          </ul>
+        </div>
+
+        <div class="exp-card" data-index="02">
+          <div class="exp-card-top">
+            <div class="exp-icon">💊</div>
+            <span class="exp-date">Jul 2024</span>
+          </div>
+          <h3 class="exp-role">Intern</h3>
+          <p class="exp-company">Pharmacie Vigueur</p>
+          <ul class="exp-details">
+            <li>Assisted team in organizing project materials and resources</li>
+            <li>Supported pharmacists in identifying and preparing medication orders</li>
+            <li>Labelled and prepared medications for distribution</li>
+            <li>Observed purchasing, restocking, and customer interactions</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">Skills &amp; Strengths</div>
+      <h2 class="section-title">What I Bring<br/>to the Table</h2>
+      <div class="skills-grid">
+        <div class="skill-pill" style="--delay:0.05s">Team Building</div>
+        <div class="skill-pill" style="--delay:0.10s">Project Management</div>
+        <div class="skill-pill" style="--delay:0.15s">Effective Communication</div>
+        <div class="skill-pill" style="--delay:0.20s">Customer Service</div>
+        <div class="skill-pill" style="--delay:0.25s">Time Management</div>
+        <div class="skill-pill" style="--delay:0.30s">Compliance</div>
+        <div class="skill-pill" style="--delay:0.35s">Goal-Oriented Mindset</div>
+        <div class="skill-pill" style="--delay:0.40s">Leadership</div>
+        <div class="skill-pill" style="--delay:0.45s">Problem Solving</div>
+      </div>
+
+      <div class="languages-block">
+        <div class="section-label" style="margin-top: 3rem;">Languages</div>
+        <div class="lang-bars">
+          <div class="lang-row">
+            <span class="lang-name">French</span>
+            <div class="lang-bar-track"><div class="lang-bar-fill" style="--w:100%"></div></div>
+            <span class="lang-level">Fluent</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-name">English</span>
+            <div class="lang-bar-track"><div class="lang-bar-fill" style="--w:100%"></div></div>
+            <span class="lang-level">Fluent</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-name">Spanish</span>
+            <div class="lang-bar-track"><div class="lang-bar-fill" style="--w:30%"></div></div>
+            <span class="lang-level">Beginner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education section">
+    <div class="container">
+      <div class="section-label">Education</div>
+      <h2 class="section-title">Academic<br/>Foundation</h2>
+      <div class="edu-grid">
+        <div class="edu-card current">
+          <span class="edu-badge">Current</span>
+          <h3>BA in Marketing</h3>
+          <p class="edu-school">Rutgers University Newark</p>
+          <p class="edu-dates">2025 – Present</p>
+        </div>
+        <div class="edu-card">
+          <span class="edu-badge completed">Completed</span>
+          <h3>High School Diploma</h3>
+          <p class="edu-school">The British School of Lomé</p>
+          <p class="edu-dates">2012 – 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="contact-sub">I'm open to opportunities, collaborations, and conversations. Reach out — I'd love to hear from you.</p>
+      <div class="contact-links">
+        <a href="mailto:geraudhoungbo1013@gmail.com" class="contact-item">
+          <div class="contact-icon">✉</div>
+          <div>
+            <p class="contact-item-label">Email</p>
+            <p class="contact-item-val">geraudhoungbo1013@gmail.com</p>
+          </div>
+        </a>
+        <a href="tel:2019945825" class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <p class="contact-item-label">Phone</p>
+            <p class="contact-item-val">201-994-5825</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">GH</span>
+      <span class="footer-copy">© 2025 Geraud Houngbo. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
